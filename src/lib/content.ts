@@ -138,7 +138,7 @@ export const projects: Project[] = [
         alt: "Analysis history with inputs, results and the approval switch",
       },
     ],
-    video: { youtubeId: "", title: "IFRS 9 Credit Impairment: from upload to approved ECL" },
+    video: { youtubeId: "4KtBNU46IcU", title: "IFRS 9 Credit Impairment: from upload to approved ECL" },
   },
   {
     slug: "trading-app",
@@ -177,7 +177,7 @@ export const projects: Project[] = [
         alt: "One replay run: every recommendation with its grade, gates and outcome",
       },
     ],
-    video: { youtubeId: "", title: "Trade Recommendation Engine: admin panel tour" },
+    video: { youtubeId: "211NJEqxr6g", title: "Trade Recommendation Engine: admin panel tour" },
   },
   {
     slug: "multi-language-news",
@@ -216,7 +216,7 @@ export const projects: Project[] = [
         alt: "Glossary terms that keep club and player names consistent across languages",
       },
     ],
-    video: { youtubeId: "", title: "Multilingual news: translation review workflow" },
+    video: { youtubeId: "fqMJ5_ZduB0", title: "Multilingual news: translation review workflow" },
   },
   {
     slug: "ethionest",
@@ -258,7 +258,7 @@ export const projects: Project[] = [
         alt: "Add expense form with validation",
       },
     ],
-    video: { youtubeId: "", title: "EthioNest Expense Manager walkthrough" },
+    video: { youtubeId: "kOwN9zOK7Ms", title: "EthioNest Expense Manager walkthrough" },
   },
   {
     slug: "revenue-dashboard",
@@ -306,7 +306,7 @@ export const projects: Project[] = [
         alt: "Users with admin, reporter and client roles; client users are scoped to one operator",
       },
     ],
-    video: { youtubeId: "", title: "Revenue & Operations Reporter walkthrough (demo data)" },
+    video: { youtubeId: "RAoiPtxCW-s", title: "Revenue & Operations Reporter walkthrough (demo data)" },
   },
   {
     slug: "sales-csv-grpc",
@@ -340,7 +340,7 @@ export const projects: Project[] = [
         alt: "A 5.5 GB, 200-million-row file aggregated across 500 departments in about 14 minutes",
       },
     ],
-    video: { youtubeId: "", title: "Streaming a 5-million-row CSV through FastAPI and gRPC" },
+    video: { youtubeId: "FG7wuB7k668", title: "Streaming a 5-million-row CSV through FastAPI and gRPC" },
   },
   {
     slug: "convex-casino",
