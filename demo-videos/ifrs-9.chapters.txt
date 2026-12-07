@@ -1,0 +1,16 @@
+0:00 Sign in; the dashboard shows approved months only
+0:18 Step 1: FLI-CCF computation (macro scenarios and CCF)
+0:44 Step 2: PD input preparation (append 12 months of PD history)
+2:06 Step 3: ECL analysis: upload the loan book workbook
+3:46 Review: remark on and approve the ECL result
+4:08 Review: approve the FLI-CCF result; PD document audit trail
+4:28 Dashboard: June 2026 now shows the approved ECL
+5:01 Report: term-loan ECL by sector and stage
+5:19 Report: ECL on other financial assets
+5:33 Report: account cure rates (the LGD floor)
+5:47 Report: collections LGD
+6:00 Report: macroeconomic projections and CCF
+6:15 Users: invite an analyst
+6:32 Users: change privilege (analyst to examiner)
+6:50 Settings: institution profile and analysis configurations
+7:06 My profile, then back to the dashboard

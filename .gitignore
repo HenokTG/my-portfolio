@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# demo walkthrough videos (uploaded to YouTube, not deployed)
+/demo-videos/*.webm
+/demo-videos/*.mp4
+
+# local planning notes (list security issues; not published)
+/DEPLOYMENT_PLAN.md

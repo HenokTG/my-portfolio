@@ -1,0 +1,16 @@
+0:00 Sign in
+0:10 Inbox: recommendations waiting for a decision
+0:25 Signals history: every analysis run, with or without a setup
+0:41 Why no recommendation? The analysis detail
+1:13 Performance: queue a replay of the last 90 days
+1:33 Overview: shadow results of every recommendation
+1:59 Calibration and skip analysis
+2:18 Compare two runs before activating a strategy
+2:33 Run 1 breakdowns
+2:54 A recommendation: levels, rationale, gates and outcome
+3:25 Journal: record a manual trade
+4:13 System: health, data freshness, providers, jobs
+4:48 Settings: versioned strategy, risk, alerts, kill switch
+5:28 Data: providers and instruments
+5:51 Bars: canonical candles built from several sources
+6:29 News, economic calendar and FX quotes

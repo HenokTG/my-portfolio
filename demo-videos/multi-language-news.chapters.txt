@@ -1,0 +1,17 @@
+0:00 Sign in as the Amharic reviewer
+0:20 Amharic queue: oldest first, one row per translation
+0:37 Claim it, then review side by side
+0:56 Glossary hints and the machine version
+1:12 Re-translate one paragraph with an instruction
+1:23 Save and approve
+1:38 My claimed items: reject with a reason
+2:03 Sign in as the editor
+2:15 Editor dashboard: backlog, published, job health
+2:29 English drafts: claim, approve and publish the original
+2:50 Publish the approved Amharic translation
+3:16 Source changed: only the edited paragraph needs a re-check
+3:40 Translation jobs: retry a failed one
+4:06 New article from pasted English text
+4:40 Translate now: machine translation on the worker
+4:56 Glossary and translation memory
+5:27 Ingestion: sources and ingested items
